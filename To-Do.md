@@ -8,6 +8,10 @@ Use CAN breakout board
 
 Steering STM <---(SPI)---> CAN breakout module <---(CAN)---> CAN breakout module <---(SPI)---> Dashboard STM
 
+In theory, should all be done, just needs to be tested on an actual STM.
+
+**MAIN TASK: FIND PINOUT FOR SPI ON DASHBOARD EVAL BOARD**
+
 2. Run multiple threads on processor
 * iComms: Poll for CAN messages
 * UI Tasks

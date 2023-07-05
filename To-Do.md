@@ -3,6 +3,11 @@
 * CAN Bus, reuse the same stack as other projects
 * Find pinouts for CAN Breakout board on STM (it's SPI)
 
+Make new ethernet cable
+Use CAN breakout board
+
+Steering STM <---(SPI)---> CAN breakout module <---(CAN)---> CAN breakout module <---(SPI)---> Dashboard STM
+
 2. Run multiple threads on processor
 * iComms: Poll for CAN messages
 * UI Tasks

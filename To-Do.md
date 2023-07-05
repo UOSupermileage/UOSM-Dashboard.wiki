@@ -12,7 +12,7 @@ In theory, should all be done, just needs to be tested on an actual STM.
 
 **MAIN TASK: FIND PINOUT FOR SPI ON DASHBOARD EVAL BOARD** D8, D9, D10, D11
 
-2. Run multiple threads on processor
+2. Run multiple tasks on dashboard
 * iComms: Poll for CAN messages
 * UI Tasks
 

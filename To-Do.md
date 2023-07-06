@@ -1,4 +1,4 @@
-# Todo
+# MVP
 1. Communicate with other micro controllers
 * CAN Bus, reuse the same stack as other projects
 * Find pinouts for CAN Breakout board on STM (it's SPI)

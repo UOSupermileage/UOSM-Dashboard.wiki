@@ -1,1 +1,3 @@
-Welcome to the UOSM-Dashboard-MCU-F769NI wiki!
+Welcome to the UOSM-Dashboard wiki!
+
+Read the setup guide: https://github.com/UOSupermileage/UOSM-Dashboard/wiki/Compiling-Project

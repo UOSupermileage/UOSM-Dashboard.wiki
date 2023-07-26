@@ -1,8 +1,21 @@
-To compile the project successfully:
+You can edit and compile this project from MacOS, Linux and Windows.
 
-1. Make your changes in the STM32 Cube IDE and in the TouchGFX Designer
-2. Make sure all your changes are saved
-3. Generate the project in the TouchGFX Designer
-4. Compile the project in STM32CubeIDE
+Here is the recommended setup.
 
-Generating the project in TouchGFX Designer is important because it generates many referenced files that the project is depending on. When you edit the .IOC file and regenerate the project with the STM32CubeIDE, it erases these files and the project is no longer able to compile.
+1. Install Software
+    * CLion (Education license available for free)
+    * STM32CubeIDE
+    * STM32CubeMX
+    * OpenOCD
+
+By installing the STM32CubeIDE, it takes care of installing the arm-none-eabi cross compiling tool chain. Alternatively, you can also just download the toolchain and the STM32CubeProg.
+
+2. Clone the project
+```bash
+git clone git@github.com:UOSupermileage/UOSM-Dashboard.git --recurse-submodules
+```
+
+3. Configure CLion paths
+TODO: Give specifics
+
+4. Build and run project

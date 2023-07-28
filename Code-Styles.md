@@ -4,4 +4,5 @@ The goal of this page is to define a standard code styling for the team to follo
 ## File Extensions
 .hpp -> This header is for C++ only.
 
-.h   -> This header is C and C++ compatible. This means pure C headers and C++ headers protected by the `__cplusplus` macro
+.h   -> This header is C and C++ compatible.
+This means pure C headers and C++ headers protected by the `__cplusplus` macro
